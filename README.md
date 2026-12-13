@@ -1,1 +1,11 @@
-<img width="280" height="246" alt="1000006941" src="https://github.com/user-attachments/assets/df54796e-b8da-47c5-a84c-d3e37eaed900" />
+<details> 
+  <summary> 
+
+  </a>
+</p>
+</summary>
+  <table align="center"><caption>
+    <tr><td align="center">
+   <p align="center"> 
+
+    (^ω^)
